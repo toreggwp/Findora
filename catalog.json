@@ -1,0 +1,664 @@
+{
+  "categories": [
+    {
+      "id": "food_cute_cartoon",
+      "name": "Еда — Cute Cartoon",
+      "objects": [
+        {
+          "id": "apple.png",
+          "name": "Яблоко",
+          "url": "./assets/objects/food_cute_cartoon/apple.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "avocado.png",
+          "name": "Авокадо",
+          "url": "./assets/objects/food_cute_cartoon/avocado.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "banana.png",
+          "name": "Банан",
+          "url": "./assets/objects/food_cute_cartoon/banana.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "bread.png",
+          "name": "Хлеб",
+          "url": "./assets/objects/food_cute_cartoon/bread.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "bubble_tea.png",
+          "name": "Бабл-ти",
+          "url": "./assets/objects/food_cute_cartoon/bubble_tea.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "burger.png",
+          "name": "Бургер",
+          "url": "./assets/objects/food_cute_cartoon/burger.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cake.png",
+          "name": "Кусочек торта",
+          "url": "./assets/objects/food_cute_cartoon/cake.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cheese.png",
+          "name": "Сыр",
+          "url": "./assets/objects/food_cute_cartoon/cheese.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "coffee.png",
+          "name": "Кофе",
+          "url": "./assets/objects/food_cute_cartoon/coffee.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "croissant.png",
+          "name": "Круассан",
+          "url": "./assets/objects/food_cute_cartoon/croissant.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cupcake.png",
+          "name": "Капкейк",
+          "url": "./assets/objects/food_cute_cartoon/cupcake.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "donut.png",
+          "name": "Пончик",
+          "url": "./assets/objects/food_cute_cartoon/donut.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "dumpling.png",
+          "name": "Пельмень",
+          "url": "./assets/objects/food_cute_cartoon/dumpling.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "fried_chicken.png",
+          "name": "Куриная ножка",
+          "url": "./assets/objects/food_cute_cartoon/fried_chicken.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "fries.png",
+          "name": "Картофель фри",
+          "url": "./assets/objects/food_cute_cartoon/fries.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "grapes.png",
+          "name": "Виноград",
+          "url": "./assets/objects/food_cute_cartoon/grapes.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "grilled_fish.png",
+          "name": "Рыба на гриле",
+          "url": "./assets/objects/food_cute_cartoon/grilled_fish.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "hot_dog.png",
+          "name": "Хот-дог",
+          "url": "./assets/objects/food_cute_cartoon/hot_dog.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "ice_cream.png",
+          "name": "Мороженое",
+          "url": "./assets/objects/food_cute_cartoon/ice_cream.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "maki.png",
+          "name": "Ролл маки",
+          "url": "./assets/objects/food_cute_cartoon/maki.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "nigiri.png",
+          "name": "Нигири",
+          "url": "./assets/objects/food_cute_cartoon/nigiri.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "pancakes.png",
+          "name": "Панкейки",
+          "url": "./assets/objects/food_cute_cartoon/pancakes.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "pizza.png",
+          "name": "Пицца",
+          "url": "./assets/objects/food_cute_cartoon/pizza.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "ramen.png",
+          "name": "Рамен",
+          "url": "./assets/objects/food_cute_cartoon/ramen.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "salmon.png",
+          "name": "Стейк лосося",
+          "url": "./assets/objects/food_cute_cartoon/salmon.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "sandwich.png",
+          "name": "Сэндвич",
+          "url": "./assets/objects/food_cute_cartoon/sandwich.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "shrimp.png",
+          "name": "Креветка",
+          "url": "./assets/objects/food_cute_cartoon/shrimp.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "strawberry.png",
+          "name": "Клубника",
+          "url": "./assets/objects/food_cute_cartoon/strawberry.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "taco.png",
+          "name": "Тако",
+          "url": "./assets/objects/food_cute_cartoon/taco.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "watermelon.png",
+          "name": "Арбуз",
+          "url": "./assets/objects/food_cute_cartoon/watermelon.png",
+          "target": true,
+          "distractor": true
+        }
+      ],
+      "backgrounds": [
+        "./assets/locations/food_cute_cartoon/table.svg"
+      ],
+      "ready": true
+    },
+    {
+      "id": "food_hand_drawn",
+      "name": "Еда — Hand Drawn",
+      "objects": [
+        {
+          "id": "apple.png",
+          "name": "Яблоко",
+          "url": "./assets/objects/food_hand_drawn/apple.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "avocado.png",
+          "name": "Авокадо",
+          "url": "./assets/objects/food_hand_drawn/avocado.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "banana.png",
+          "name": "Банан",
+          "url": "./assets/objects/food_hand_drawn/banana.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "bread.png",
+          "name": "Хлеб",
+          "url": "./assets/objects/food_hand_drawn/bread.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "bubble_tea.png",
+          "name": "Бабл-ти",
+          "url": "./assets/objects/food_hand_drawn/bubble_tea.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "burger.png",
+          "name": "Бургер",
+          "url": "./assets/objects/food_hand_drawn/burger.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cake.png",
+          "name": "Кусочек торта",
+          "url": "./assets/objects/food_hand_drawn/cake.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cheese.png",
+          "name": "Сыр",
+          "url": "./assets/objects/food_hand_drawn/cheese.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "coffee.png",
+          "name": "Кофе",
+          "url": "./assets/objects/food_hand_drawn/coffee.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "croissant.png",
+          "name": "Круассан",
+          "url": "./assets/objects/food_hand_drawn/croissant.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cupcake.png",
+          "name": "Капкейк",
+          "url": "./assets/objects/food_hand_drawn/cupcake.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "donut.png",
+          "name": "Пончик",
+          "url": "./assets/objects/food_hand_drawn/donut.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "dumpling.png",
+          "name": "Пельмень",
+          "url": "./assets/objects/food_hand_drawn/dumpling.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "fried_chicken.png",
+          "name": "Куриная ножка",
+          "url": "./assets/objects/food_hand_drawn/fried_chicken.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "fries.png",
+          "name": "Картофель фри",
+          "url": "./assets/objects/food_hand_drawn/fries.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "grapes.png",
+          "name": "Виноград",
+          "url": "./assets/objects/food_hand_drawn/grapes.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "grilled_fish.png",
+          "name": "Рыба на гриле",
+          "url": "./assets/objects/food_hand_drawn/grilled_fish.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "hot_dog.png",
+          "name": "Хот-дог",
+          "url": "./assets/objects/food_hand_drawn/hot_dog.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "ice_cream.png",
+          "name": "Мороженое",
+          "url": "./assets/objects/food_hand_drawn/ice_cream.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "maki.png",
+          "name": "Ролл маки",
+          "url": "./assets/objects/food_hand_drawn/maki.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "nigiri.png",
+          "name": "Нигири",
+          "url": "./assets/objects/food_hand_drawn/nigiri.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "pancakes.png",
+          "name": "Панкейки",
+          "url": "./assets/objects/food_hand_drawn/pancakes.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "pizza.png",
+          "name": "Пицца",
+          "url": "./assets/objects/food_hand_drawn/pizza.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "ramen.png",
+          "name": "Рамен",
+          "url": "./assets/objects/food_hand_drawn/ramen.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "salmon.png",
+          "name": "Стейк лосося",
+          "url": "./assets/objects/food_hand_drawn/salmon.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "sandwich.png",
+          "name": "Сэндвич",
+          "url": "./assets/objects/food_hand_drawn/sandwich.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "shrimp.png",
+          "name": "Креветка",
+          "url": "./assets/objects/food_hand_drawn/shrimp.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "strawberry.png",
+          "name": "Клубника",
+          "url": "./assets/objects/food_hand_drawn/strawberry.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "taco.png",
+          "name": "Тако",
+          "url": "./assets/objects/food_hand_drawn/taco.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "watermelon.png",
+          "name": "Арбуз",
+          "url": "./assets/objects/food_hand_drawn/watermelon.png",
+          "target": true,
+          "distractor": true
+        }
+      ],
+      "backgrounds": [
+        "./assets/locations/food_hand_drawn/table.svg"
+      ],
+      "ready": true
+    },
+    {
+      "id": "food_pixel",
+      "name": "Еда — Pixel Art",
+      "objects": [
+        {
+          "id": "apple.png",
+          "name": "Яблоко",
+          "url": "./assets/objects/food_pixel/apple.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "avocado.png",
+          "name": "Авокадо",
+          "url": "./assets/objects/food_pixel/avocado.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "banana.png",
+          "name": "Банан",
+          "url": "./assets/objects/food_pixel/banana.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "bread.png",
+          "name": "Хлеб",
+          "url": "./assets/objects/food_pixel/bread.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "bubble_tea.png",
+          "name": "Бабл-ти",
+          "url": "./assets/objects/food_pixel/bubble_tea.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "burger.png",
+          "name": "Бургер",
+          "url": "./assets/objects/food_pixel/burger.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cake.png",
+          "name": "Кусочек торта",
+          "url": "./assets/objects/food_pixel/cake.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cheese.png",
+          "name": "Сыр",
+          "url": "./assets/objects/food_pixel/cheese.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "coffee.png",
+          "name": "Кофе",
+          "url": "./assets/objects/food_pixel/coffee.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "croissant.png",
+          "name": "Круассан",
+          "url": "./assets/objects/food_pixel/croissant.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "cupcake.png",
+          "name": "Капкейк",
+          "url": "./assets/objects/food_pixel/cupcake.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "donut.png",
+          "name": "Пончик",
+          "url": "./assets/objects/food_pixel/donut.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "dumpling.png",
+          "name": "Пельмень",
+          "url": "./assets/objects/food_pixel/dumpling.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "fried_chicken.png",
+          "name": "Куриная ножка",
+          "url": "./assets/objects/food_pixel/fried_chicken.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "fries.png",
+          "name": "Картофель фри",
+          "url": "./assets/objects/food_pixel/fries.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "grapes.png",
+          "name": "Виноград",
+          "url": "./assets/objects/food_pixel/grapes.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "grilled_fish.png",
+          "name": "Рыба на гриле",
+          "url": "./assets/objects/food_pixel/grilled_fish.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "hot_dog.png",
+          "name": "Хот-дог",
+          "url": "./assets/objects/food_pixel/hot_dog.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "ice_cream.png",
+          "name": "Мороженое",
+          "url": "./assets/objects/food_pixel/ice_cream.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "maki.png",
+          "name": "Ролл маки",
+          "url": "./assets/objects/food_pixel/maki.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "nigiri.png",
+          "name": "Нигири",
+          "url": "./assets/objects/food_pixel/nigiri.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "pancakes.png",
+          "name": "Панкейки",
+          "url": "./assets/objects/food_pixel/pancakes.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "pizza.png",
+          "name": "Пицца",
+          "url": "./assets/objects/food_pixel/pizza.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "ramen.png",
+          "name": "Рамен",
+          "url": "./assets/objects/food_pixel/ramen.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "salmon.png",
+          "name": "Стейк лосося",
+          "url": "./assets/objects/food_pixel/salmon.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "sandwich.png",
+          "name": "Сэндвич",
+          "url": "./assets/objects/food_pixel/sandwich.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "shrimp.png",
+          "name": "Креветка",
+          "url": "./assets/objects/food_pixel/shrimp.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "strawberry.png",
+          "name": "Клубника",
+          "url": "./assets/objects/food_pixel/strawberry.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "taco.png",
+          "name": "Тако",
+          "url": "./assets/objects/food_pixel/taco.png",
+          "target": true,
+          "distractor": true
+        },
+        {
+          "id": "watermelon.png",
+          "name": "Арбуз",
+          "url": "./assets/objects/food_pixel/watermelon.png",
+          "target": true,
+          "distractor": true
+        }
+      ],
+      "backgrounds": [
+        "./assets/locations/food_pixel/table.svg"
+      ],
+      "ready": true
+    }
+  ]
+}
